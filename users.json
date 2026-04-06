@@ -1,0 +1,41 @@
+[
+  {
+    "email": "25bcna43@kristujayanti.com",
+    "firstLogin": "2026-04-01T08:56:47.215Z",
+    "lastLogin": "2026-04-01T08:56:47.215Z",
+    "loginCount": 1
+  },
+  {
+    "email": "Rahuliya@gamil.com",
+    "firstLogin": "2026-04-01T09:01:50.687Z",
+    "lastLogin": "2026-04-01T09:01:50.687Z",
+    "loginCount": 1
+  },
+  {
+    "email": "Rahul@gmail.com",
+    "firstLogin": "2026-04-01T09:21:09.013Z",
+    "loginCount": 3
+  },
+  {
+    "email": "R@gmail.com",
+    "loginCount": 1
+  },
+  {
+    "id": "1775159980302",
+    "name": "Raju",
+    "email": "Raju@gmail.com",
+    "password": "$2b$10$8BXaKnIAAEQHNY93h.BIIeGRyXweoqMZKdvmzioA8jLkCDXj3kGFG",
+    "createdAt": "2026-04-02T19:59:40.302Z",
+    "lastLogin": "2026-04-02T20:02:34.364Z",
+    "loginCount": 2
+  },
+  {
+    "id": "1775321883774",
+    "name": "rajesh",
+    "email": "raju@gmail.com",
+    "password": "$2b$10$Ki6728Pf4f2YvnTVTl4pdu2gm8tsp5giDFIQF5Dxp6lEP5oj9qytm",
+    "createdAt": "2026-04-04T16:58:03.804Z",
+    "lastLogin": null,
+    "loginCount": 0
+  }
+]
